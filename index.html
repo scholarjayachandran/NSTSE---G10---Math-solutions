@@ -1,0 +1,2326 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="briefing">
+  <title>Class 10 NSTSE Mathematics Practice — Questions 46 to 55</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: warm stone-white paper */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --tertiary: #785008;
+      --error: #b42318;
+      --on-error: #ffffff;
+
+      /* Semantic harmonised tokens */
+      --positive: #2b6e52;
+      --positive-container: #e8f3ee;
+      --error-container: #fbeae9;
+      --warning: #785008;
+      --warning-container: #f8efd8;
+      --secondary-container: #e8f0f3;
+      --focus: #1f4e5f;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Fonts */
+      --font-headline: 'Source Serif 4', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --badge-radius: 2px;
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+      --button-border-secondary: 1px solid var(--outline-variant);
+      --focus-ring: 2px solid var(--focus);
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    button:focus-visible,
+    select:focus-visible,
+    input:focus-visible,
+    [tabindex]:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    /* Dossier Header */
+    .dossier-header {
+      padding-top: var(--space-sm);
+    }
+
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+
+    .dossier-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: 0.1875rem 0.5rem;
+      border-radius: var(--badge-radius);
+      display: inline-block;
+    }
+
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.1;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      line-height: 1.45;
+      color: var(--secondary);
+      margin: var(--space-xs) 0 0 0;
+      max-width: 72ch;
+    }
+
+    /* Summary Strip */
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    .stat-card {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      padding: var(--space-md);
+    }
+
+    .stat-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+    }
+
+    .stat-value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.375rem, 1.15rem + 0.6vw, 1.75rem);
+      line-height: 1.15;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+    }
+
+    .stat-sub {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      background: var(--surface-container);
+      border-radius: var(--badge-radius);
+      overflow: hidden;
+      margin-top: var(--space-xs);
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--positive);
+      width: 0%;
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Control Toolbar */
+    .toolbar-panel {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+
+    .control-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      gap: var(--space-md);
+    }
+
+    .field-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+    }
+
+    .select-input {
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--on-surface);
+      background: var(--surface-container-low);
+      border: var(--button-border-secondary);
+      border-radius: var(--rounded);
+      min-height: 44px;
+      padding: 0 var(--space-xl) 0 var(--space-md);
+      cursor: pointer;
+    }
+
+    .segmented-group {
+      display: inline-flex;
+      background: var(--surface-container-low);
+      border: var(--button-border-secondary);
+      border-radius: var(--rounded);
+      padding: 2px;
+      gap: 2px;
+      min-height: 44px;
+      align-items: center;
+    }
+
+    .segmented-btn {
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 600;
+      background: transparent;
+      color: var(--on-surface-variant);
+      border: 0;
+      border-radius: var(--badge-radius);
+      padding: 0 var(--space-md);
+      min-height: 38px;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+
+    .segmented-btn:hover {
+      color: var(--on-surface);
+      background: var(--surface-container);
+    }
+
+    .segmented-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Buttons */
+    .btn {
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 600;
+      border-radius: var(--rounded);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 1px solid var(--primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--secondary);
+      border-color: var(--secondary);
+    }
+
+    .btn-secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: var(--button-border-secondary);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--secondary);
+      border: 1px solid transparent;
+    }
+    .btn-ghost:hover:not(:disabled) {
+      background: var(--secondary-container);
+    }
+
+    .btn-danger-outline {
+      background: var(--surface-container-low);
+      color: var(--error);
+      border: 1px solid var(--outline-variant);
+    }
+    .btn-danger-outline:hover:not(:disabled),
+    .btn-danger-outline.is-armed {
+      background: var(--error-container);
+      border-color: var(--error);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* Question Navigator Strip */
+    .nav-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: var(--card-border);
+    }
+
+    .nav-strip-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+      margin-right: var(--space-xs);
+    }
+
+    .q-pill {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0 var(--space-sm);
+      border-radius: var(--rounded);
+      border: var(--card-border);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+
+    .q-pill:hover {
+      background: var(--surface-container-high);
+    }
+
+    .q-pill.is-current {
+      box-shadow: inset 0 -3px 0 var(--secondary);
+      font-weight: 700;
+    }
+
+    .q-pill.is-correct {
+      background: var(--positive-container);
+      color: var(--positive);
+      border-color: var(--positive);
+    }
+
+    .q-pill.is-wrong {
+      background: var(--error-container);
+      color: var(--error);
+      border-color: var(--error);
+    }
+
+    .q-pill.is-selected {
+      background: var(--warning-container);
+      color: var(--tertiary);
+      border-color: var(--tertiary);
+    }
+
+    /* Main Question List */
+    .questions-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xl);
+    }
+
+    .question-card {
+      container-type: inline-size;
+      scroll-margin-top: var(--space-lg);
+      transition: box-shadow var(--dur-short) var(--ease-out);
+    }
+
+    .question-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--card-border);
+      margin-bottom: var(--space-md);
+    }
+
+    .question-id-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.875rem;
+      color: var(--on-primary-container);
+      background: var(--primary-container);
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--badge-radius);
+      letter-spacing: 0.04em;
+    }
+
+    .topic-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--secondary);
+      background: var(--secondary-container);
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--rounded);
+    }
+
+    .status-badge {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+    }
+
+    .status-badge.is-correct {
+      background: var(--positive-container);
+      color: var(--positive);
+    }
+
+    .status-badge.is-wrong {
+      background: var(--error-container);
+      color: var(--error);
+    }
+
+    .status-badge.is-revealed {
+      background: var(--warning-container);
+      color: var(--tertiary);
+    }
+
+    .question-body-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    .question-body-grid.has-diagram {
+      grid-template-columns: minmax(0, 1.45fr) minmax(240px, 1fr);
+    }
+
+    .problem-statement {
+      font-family: var(--font-headline);
+      font-size: clamp(1.125rem, 1rem + 0.35vw, 1.25rem);
+      font-weight: 400;
+      line-height: 1.55;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .diagram-box {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .diagram-caption {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-align: center;
+    }
+
+    /* Options Grid */
+    .options-fieldset {
+      border: 0;
+      margin: var(--space-lg) 0 0 0;
+      padding: 0;
+    }
+
+    .options-legend {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-sm);
+      padding: 0;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .option-btn {
+      width: 100%;
+      min-height: 52px;
+      text-align: left;
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      cursor: pointer;
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+
+    .option-btn:hover {
+      background: var(--surface-container);
+    }
+
+    .option-btn.is-selected {
+      background: var(--secondary-container);
+      box-shadow: inset 0 0 0 2px var(--secondary);
+    }
+
+    .option-btn.is-correct-choice {
+      background: var(--positive-container);
+      box-shadow: inset 0 0 0 2px var(--positive);
+    }
+
+    .option-btn.is-wrong-choice {
+      background: var(--error-container);
+      box-shadow: inset 0 0 0 2px var(--error);
+    }
+
+    .option-letter {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.875rem;
+      width: 28px;
+      height: 28px;
+      border-radius: var(--badge-radius);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .option-btn.is-selected .option-letter {
+      background: var(--secondary);
+      color: var(--on-primary);
+    }
+
+    .option-btn.is-correct-choice .option-letter {
+      background: var(--positive);
+      color: var(--on-primary);
+    }
+
+    .option-btn.is-wrong-choice .option-letter {
+      background: var(--error);
+      color: var(--on-error);
+    }
+
+    .option-text {
+      flex: 1;
+      line-height: 1.4;
+    }
+
+    /* Action Bar inside Question */
+    .question-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+      padding-top: var(--space-md);
+      border-top: var(--card-border);
+    }
+
+    .question-actions-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Feedback Banner */
+    .feedback-banner {
+      margin-top: var(--space-md);
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      border-left: 4px solid var(--secondary);
+      background: var(--secondary-container);
+      font-size: 0.9375rem;
+    }
+
+    .feedback-banner.is-correct {
+      border-left-color: var(--positive);
+      background: var(--positive-container);
+      color: var(--on-surface);
+    }
+
+    .feedback-banner.is-wrong {
+      border-left-color: var(--error);
+      background: var(--error-container);
+      color: var(--on-surface);
+    }
+
+    .feedback-banner.is-prompt {
+      border-left-color: var(--tertiary);
+      background: var(--warning-container);
+      color: var(--on-surface);
+    }
+
+    /* Hint Drawer */
+    .hint-box {
+      margin-top: var(--space-md);
+      padding: var(--space-md);
+      background: var(--surface-container);
+      border-top: 2px solid var(--secondary);
+      border-radius: 0 0 var(--rounded) var(--rounded);
+      font-size: 0.9375rem;
+    }
+
+    .hint-title {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--secondary);
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Step-by-Step Solution Panel */
+    .solution-panel {
+      margin-top: var(--space-lg);
+      background: var(--background);
+      border: var(--card-border);
+      border-top: var(--section-rule);
+      border-radius: 0 0 var(--rounded) var(--rounded);
+      padding: var(--space-lg);
+    }
+
+    .solution-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+
+    .solution-heading {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    .answer-chip {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: var(--positive-container);
+      color: var(--positive);
+      padding: 0.25rem 0.6rem;
+      border-radius: var(--rounded);
+    }
+
+    .solution-steps {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .solution-step {
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr);
+      gap: var(--space-md);
+      padding: var(--space-md) 0;
+      border-top: var(--card-border);
+      align-items: start;
+    }
+
+    .solution-step:first-child {
+      border-top: 0;
+      padding-top: 0;
+    }
+
+    .solution-step:last-child {
+      padding-bottom: 0;
+    }
+
+    .step-index {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+      background: var(--secondary-container);
+      width: 32px;
+      height: 28px;
+      border-radius: var(--badge-radius);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .step-content {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .step-label {
+      font-weight: 600;
+      font-size: 0.9375rem;
+      color: var(--on-surface);
+    }
+
+    .step-math-line {
+      display: block;
+      width: 100%;
+      background: var(--surface-container-low);
+      border-left: 3px solid var(--outline-variant);
+      padding: var(--space-sm) var(--space-md);
+      overflow-x: auto;
+      font-size: 1rem;
+      color: var(--on-surface);
+    }
+
+    .step-note {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin-top: 2px;
+    }
+
+    .solution-verification {
+      margin-top: var(--space-md);
+      padding: var(--space-md);
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      font-size: 0.9rem;
+      color: var(--on-surface);
+    }
+
+    .solution-verification strong {
+      color: var(--secondary);
+    }
+
+    /* Focused Mode Pagination */
+    .focused-pager {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      padding: var(--space-md) var(--space-lg);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+    }
+
+    .focused-pager-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+    }
+
+    /* Empty Filter State */
+    .empty-state {
+      text-align: left;
+      padding: var(--space-xl);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-md);
+    }
+
+    /* Footer */
+    .dossier-footer {
+      border-top: var(--section-rule);
+      padding-top: var(--space-md);
+      padding-bottom: var(--space-xl);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    /* KaTeX refinement */
+    .katex-display {
+      margin: 0.25rem 0;
+      text-align: left;
+    }
+
+    @container (max-width: 640px) {
+      .question-body-grid.has-diagram {
+        grid-template-columns: 1fr;
+      }
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .summary-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        grid-template-columns: 1fr;
+        padding: var(--space-md);
+        gap: var(--space-md);
+      }
+      .summary-strip {
+        grid-template-columns: 1fr;
+      }
+      .figure-card {
+        padding: var(--space-md);
+      }
+      .solution-panel {
+        padding: var(--space-md);
+      }
+      .solution-step {
+        grid-template-columns: 1fr;
+        gap: var(--space-xs);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+    <header class="dossier-header">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Practice Dossier</span>
+          <span class="dossier-meta">Class 10 NSTSE · Mathematics · Questions 46–55</span>
+        </div>
+        <span class="dossier-meta" id="paper-ref">Source: G10_NSTSE_2026 (Paper 1P224)</span>
+      </div>
+      <h1 class="title">Class 10 NSTSE Mathematics Practice</h1>
+      <p class="standfirst">Interactive multiple-choice practice across geometry, algebra, mensuration, arithmetic progressions, and trigonometry—with instant answer checking and line-by-line worked derivations.</p>
+    </header>
+
+    <section class="summary-strip" aria-label="Practice summary">
+      <div class="figure-card stat-card">
+        <span class="stat-label">Questions Attempted</span>
+        <span class="stat-value" id="stat-attempted">0 / 10</span>
+        <span class="stat-sub" id="stat-remaining">10 remaining to check</span>
+      </div>
+      <div class="figure-card stat-card">
+        <span class="stat-label">Correct Answers</span>
+        <span class="stat-value" id="stat-correct">0 / 10</span>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+      <div class="figure-card stat-card">
+        <span class="stat-label">Accuracy</span>
+        <span class="stat-value" id="stat-accuracy">—</span>
+        <span class="stat-sub" id="stat-accuracy-note">Check an answer to begin</span>
+      </div>
+      <div class="figure-card stat-card">
+        <span class="stat-label">Solutions Viewed</span>
+        <span class="stat-value" id="stat-solutions">0 / 10</span>
+        <span class="stat-sub">Line-by-line derivations</span>
+      </div>
+    </section>
+
+    <section class="toolbar-panel" aria-label="Workspace controls">
+      <div class="toolbar-row">
+        <div class="control-group">
+          <div class="field-stack">
+            <label class="field-label" for="topic-filter">Filter by Topic or Status</label>
+            <select class="select-input" id="topic-filter" onchange="setFilter(this.value)">
+              <option value="all">All Questions (46–55)</option>
+              <option value="unanswered">Unanswered Only</option>
+              <option value="incorrect">Needs Review (Incorrect)</option>
+              <option value="Geometry & Mensuration">Geometry &amp; Mensuration (Q46, Q50, Q53)</option>
+              <option value="Algebra & Polynomials">Algebra &amp; Polynomials (Q48, Q49, Q51, Q54)</option>
+              <option value="Number System & AP">Number System &amp; AP (Q47, Q52)</option>
+              <option value="Trigonometry">Trigonometry (Q55)</option>
+            </select>
+          </div>
+
+          <div class="field-stack">
+            <span class="field-label">Practice View</span>
+            <div class="segmented-group" role="group" aria-label="Practice view mode">
+              <button type="button" class="segmented-btn is-active" id="btn-mode-all" onclick="setViewMode('all')">All Questions</button>
+              <button type="button" class="segmented-btn" id="btn-mode-focused" onclick="setViewMode('focused')">One at a Time</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button type="button" class="btn btn-secondary" id="btn-toggle-all-solutions" onclick="toggleAllSolutions()">Show All Solutions</button>
+          <button type="button" class="btn btn-secondary" onclick="exportSummary()">Export Summary</button>
+          <button type="button" class="btn btn-danger-outline" id="btn-reset-all" onclick="resetProgress(this)">Reset Progress</button>
+        </div>
+      </div>
+
+      <div class="nav-strip" id="question-nav" aria-label="Question index"></div>
+    </section>
+
+    <div id="focused-pager-top"></div>
+
+    <section class="questions-stack" id="questions-container" aria-label="Practice questions"></section>
+
+    <div id="focused-pager-bottom"></div>
+
+    <footer class="dossier-footer">
+      <span>Questions 46–55 adapted from G10_NSTSE_2026.pdf (Class 10 Mathematics).</span>
+      <span>Progress is saved automatically within this notebook workspace.</span>
+    </footer>
+  </main>
+
+  <api-shim></api-shim>
+  <script>
+    const QUESTIONS = [
+      {
+        num: 46,
+        topic: `Geometry & Mensuration`,
+        subtopic: `Triangles · Basic Proportionality Theorem`,
+        statementHtml: `In $\\triangle ABC$, if $DE \\parallel BC$, $AD = (7x - 4)\\text{ cm}$, $AE = (5x - 2)\\text{ cm}$, $DB = (3x + 4)\\text{ cm}$ and $EC = 3x\\text{ cm}$, then choose the value of $x$.`,
+        diagram: `q46`,
+        diagramCaption: `Triangle ABC with DE parallel to BC`,
+        options: [
+          { key: `A`, tex: `3\\text{ cm}`, fallback: `3 cm` },
+          { key: `B`, tex: `5\\text{ cm}`, fallback: `5 cm` },
+          { key: `C`, tex: `4\\text{ cm}`, fallback: `4 cm` },
+          { key: `D`, tex: `2.5\\text{ cm}`, fallback: `2.5 cm` }
+        ],
+        correct: `C`,
+        hint: `Since $DE \\parallel BC$, apply the Basic Proportionality Theorem (Thales's Theorem): $\\frac{AD}{DB} = \\frac{AE}{EC}$. Cross-multiply to form a quadratic equation in $x$, and discard any root that produces a negative segment length.`,
+        steps: [
+          {
+            label: `Apply the Basic Proportionality Theorem (since DE is parallel to BC)`,
+            tex: `\\frac{AD}{DB} = \\frac{AE}{EC}`,
+            fallback: `AD / DB = AE / EC`,
+            note: `A line drawn parallel to one side of a triangle divides the other two sides in the same ratio.`
+          },
+          {
+            label: `Substitute the given algebraic expressions for each segment`,
+            tex: `\\frac{7x - 4}{3x + 4} = \\frac{5x - 2}{3x}`,
+            fallback: `(7x - 4) / (3x + 4) = (5x - 2) / (3x)`
+          },
+          {
+            label: `Cross-multiply to clear the denominators`,
+            tex: `(7x - 4)(3x) = (5x - 2)(3x + 4)`,
+            fallback: `(7x - 4)(3x) = (5x - 2)(3x + 4)`
+          },
+          {
+            label: `Expand the left-hand side`,
+            tex: `21x^2 - 12x = (5x - 2)(3x + 4)`,
+            fallback: `21x^2 - 12x = (5x - 2)(3x + 4)`
+          },
+          {
+            label: `Expand the right-hand side`,
+            tex: `21x^2 - 12x = 15x^2 + 20x - 6x - 8`,
+            fallback: `21x^2 - 12x = 15x^2 + 20x - 6x - 8`
+          },
+          {
+            label: `Combine like terms on the right-hand side`,
+            tex: `21x^2 - 12x = 15x^2 + 14x - 8`,
+            fallback: `21x^2 - 12x = 15x^2 + 14x - 8`
+          },
+          {
+            label: `Bring all terms to the left-hand side`,
+            tex: `21x^2 - 15x^2 - 12x - 14x + 8 = 0`,
+            fallback: `21x^2 - 15x^2 - 12x - 14x + 8 = 0`
+          },
+          {
+            label: `Simplify into a standard quadratic equation`,
+            tex: `6x^2 - 26x + 8 = 0`,
+            fallback: `6x^2 - 26x + 8 = 0`
+          },
+          {
+            label: `Divide every term by 2`,
+            tex: `3x^2 - 13x + 4 = 0`,
+            fallback: `3x^2 - 13x + 4 = 0`
+          },
+          {
+            label: `Split the middle term (−13x = −12x − x)`,
+            tex: `3x^2 - 12x - x + 4 = 0`,
+            fallback: `3x^2 - 12x - x + 4 = 0`
+          },
+          {
+            label: `Factorise by grouping pairs of terms`,
+            tex: `3x(x - 4) - 1(x - 4) = 0`,
+            fallback: `3x(x - 4) - 1(x - 4) = 0`
+          },
+          {
+            label: `Write as a product of two linear factors`,
+            tex: `(3x - 1)(x - 4) = 0`,
+            fallback: `(3x - 1)(x - 4) = 0`
+          },
+          {
+            label: `Solve each factor equal to zero`,
+            tex: `x = \\frac{1}{3} \\quad \\text{or} \\quad x = 4`,
+            fallback: `x = 1/3 or x = 4`
+          },
+          {
+            label: `Test x = 1/3 for physical validity`,
+            tex: `AD = 7\\left(\\frac{1}{3}\\right) - 4 = -\\frac{5}{3}\\text{ cm} < 0`,
+            fallback: `AD = 7(1/3) - 4 = -5/3 cm < 0`,
+            note: `A geometric length cannot be negative, so x = 1/3 is rejected.`
+          },
+          {
+            label: `Confirm x = 4 gives positive lengths and equal ratios`,
+            tex: `\\frac{AD}{DB} = \\frac{24}{16} = \\frac{3}{2} \\quad \\text{and} \\quad \\frac{AE}{EC} = \\frac{18}{12} = \\frac{3}{2}`,
+            fallback: `AD/DB = 24/16 = 3/2 and AE/EC = 18/12 = 3/2`
+          }
+        ],
+        verification: `For $x = 4$, the segment lengths are $AD = 24\\text{ cm}$, $DB = 16\\text{ cm}$, $AE = 18\\text{ cm}$, and $EC = 12\\text{ cm}$. Hence option C ($4\\text{ cm}$) is correct.`
+      },
+      {
+        num: 47,
+        topic: `Number System & AP`,
+        subtopic: `Real Numbers · Surds & Rationality`,
+        statementHtml: `Choose the irrational number.`,
+        diagram: null,
+        options: [
+          { key: `A`, tex: `(5 + \\sqrt{18})`, fallback: `(5 + sqrt(18))` },
+          { key: `B`, tex: `(7 + \\sqrt{576})`, fallback: `(7 + sqrt(576))` },
+          { key: `C`, tex: `(\\sqrt{1058} - 23\\sqrt{2})`, fallback: `(sqrt(1058) - 23 sqrt(2))` },
+          { key: `D`, tex: `(\\sqrt{32} - \\sqrt{18} - \\sqrt{2})`, fallback: `(sqrt(32) - sqrt(18) - sqrt(2))` }
+        ],
+        correct: `A`,
+        hint: `Simplify each square root by pulling out the largest perfect square factor (for instance, $1058 = 2 \\times 529 = 2 \\times 23^2$ and $576 = 24^2$) to see which radicals cancel completely.`,
+        steps: [
+          {
+            label: `Examine Option A: factor out the perfect square inside 18`,
+            tex: `5 + \\sqrt{18} = 5 + \\sqrt{9 \\times 2}`,
+            fallback: `5 + sqrt(18) = 5 + sqrt(9 * 2)`
+          },
+          {
+            label: `Simplify Option A`,
+            tex: `5 + \\sqrt{9 \\times 2} = 5 + 3\\sqrt{2}`,
+            fallback: `5 + sqrt(9 * 2) = 5 + 3*sqrt(2)`,
+            note: `Since sqrt(2) is irrational, 3*sqrt(2) is irrational, and adding rational 5 leaves an irrational number.`
+          },
+          {
+            label: `Examine Option B: evaluate the square root of 576`,
+            tex: `\\sqrt{576} = \\sqrt{24^2} = 24`,
+            fallback: `sqrt(576) = sqrt(24^2) = 24`
+          },
+          {
+            label: `Simplify Option B`,
+            tex: `7 + \\sqrt{576} = 7 + 24 = 31`,
+            fallback: `7 + sqrt(576) = 7 + 24 = 31`,
+            note: `31 is an integer and therefore rational.`
+          },
+          {
+            label: `Examine Option C: prime-factorise 1058`,
+            tex: `1058 = 2 \\times 529 = 2 \\times 23^2`,
+            fallback: `1058 = 2 * 529 = 2 * 23^2`
+          },
+          {
+            label: `Simplify the first radical in Option C`,
+            tex: `\\sqrt{1058} = \\sqrt{23^2 \\times 2} = 23\\sqrt{2}`,
+            fallback: `sqrt(1058) = 23*sqrt(2)`
+          },
+          {
+            label: `Substitute back into Option C`,
+            tex: `\\sqrt{1058} - 23\\sqrt{2} = 23\\sqrt{2} - 23\\sqrt{2} = 0`,
+            fallback: `sqrt(1058) - 23*sqrt(2) = 23*sqrt(2) - 23*sqrt(2) = 0`,
+            note: `0 is a rational number.`
+          },
+          {
+            label: `Examine Option D: simplify sqrt(32) and sqrt(18)`,
+            tex: `\\sqrt{32} = \\sqrt{16 \\times 2} = 4\\sqrt{2} \\quad \\text{and} \\quad \\sqrt{18} = \\sqrt{9 \\times 2} = 3\\sqrt{2}`,
+            fallback: `sqrt(32) = 4*sqrt(2) and sqrt(18) = 3*sqrt(2)`
+          },
+          {
+            label: `Substitute both simplified radicals into Option D`,
+            tex: `\\sqrt{32} - \\sqrt{18} - \\sqrt{2} = 4\\sqrt{2} - 3\\sqrt{2} - \\sqrt{2}`,
+            fallback: `4*sqrt(2) - 3*sqrt(2) - sqrt(2)`
+          },
+          {
+            label: `Combine coefficients of sqrt(2)`,
+            tex: `(4 - 3 - 1)\\sqrt{2} = 0\\sqrt{2} = 0`,
+            fallback: `(4 - 3 - 1)*sqrt(2) = 0`,
+            note: `Again, 0 is rational.`
+          }
+        ],
+        verification: `Options B, C, and D simplify to $31$, $0$, and $0$ respectively (all rational). Only Option A ($5 + 3\\sqrt{2}$) remains irrational.`
+      },
+      {
+        num: 48,
+        topic: `Algebra & Polynomials`,
+        subtopic: `Pair of Linear / Reducible Equations`,
+        statementHtml: `What is the solution of $4x + 6y = xy$ and $8x + 9y = xy$ ?`,
+        diagram: null,
+        options: [
+          { key: `A`, tex: `x = 3,\\; y = 4`, fallback: `x = 3, y = 4` },
+          { key: `B`, tex: `x = -3,\\; y = 4`, fallback: `x = -3, y = 4` },
+          { key: `C`, tex: `x = 3,\\; y = -4`, fallback: `x = 3, y = -4` },
+          { key: `D`, tex: `x = -3,\\; y = -4`, fallback: `x = -3, y = -4` }
+        ],
+        correct: `C`,
+        hint: `Both equations have $xy$ on the right-hand side. Subtract the first equation from the second to eliminate $xy$ immediately and obtain a direct linear relation between $x$ and $y$.`,
+        steps: [
+          {
+            label: `Label the two given equations`,
+            tex: `4x + 6y = xy \\quad \\cdots (1) \\qquad \\text{and} \\qquad 8x + 9y = xy \\quad \\cdots (2)`,
+            fallback: `4x + 6y = xy ... (1) and 8x + 9y = xy ... (2)`
+          },
+          {
+            label: `Subtract equation (1) from equation (2) to eliminate xy`,
+            tex: `(8x + 9y) - (4x + 6y) = xy - xy`,
+            fallback: `(8x + 9y) - (4x + 6y) = xy - xy`
+          },
+          {
+            label: `Simplify the resulting linear equation`,
+            tex: `4x + 3y = 0`,
+            fallback: `4x + 3y = 0`
+          },
+          {
+            label: `Express x in terms of y`,
+            tex: `4x = -3y \\implies x = -\\frac{3}{4}y`,
+            fallback: `4x = -3y => x = -(3/4)y`
+          },
+          {
+            label: `Substitute x = -(3/4)y into equation (1)`,
+            tex: `4\\left(-\\frac{3}{4}y\\right) + 6y = \\left(-\\frac{3}{4}y\\right)y`,
+            fallback: `4(-(3/4)y) + 6y = (-(3/4)y)y`
+          },
+          {
+            label: `Simplify both sides`,
+            tex: `-3y + 6y = -\\frac{3}{4}y^2`,
+            fallback: `-3y + 6y = -(3/4)y^2`
+          },
+          {
+            label: `Combine the terms on the left-hand side`,
+            tex: `3y = -\\frac{3}{4}y^2`,
+            fallback: `3y = -(3/4)y^2`
+          },
+          {
+            label: `Multiply both sides by 4`,
+            tex: `12y = -3y^2`,
+            fallback: `12y = -3y^2`
+          },
+          {
+            label: `Rearrange and factorise`,
+            tex: `3y^2 + 12y = 0 \\implies 3y(y + 4) = 0`,
+            fallback: `3y^2 + 12y = 0 => 3y(y + 4) = 0`
+          },
+          {
+            label: `Solve for y (selecting the non-zero solution matching the options)`,
+            tex: `y = -4 \\quad (\\text{since } y = 0 \\text{ gives } x = 0)`,
+            fallback: `y = -4 (since y = 0 gives x = 0)`
+          },
+          {
+            label: `Substitute y = -4 back into x = -(3/4)y`,
+            tex: `x = -\\frac{3}{4}(-4) = 3`,
+            fallback: `x = -(3/4)(-4) = 3`
+          }
+        ],
+        verification: `Check $(x, y) = (3, -4)$: Equation (1) gives $4(3) + 6(-4) = 12 - 24 = -12 = 3(-4)$; Equation (2) gives $8(3) + 9(-4) = 24 - 36 = -12 = 3(-4)$. Both hold, so Option C is correct.`
+      },
+      {
+        num: 49,
+        topic: `Algebra & Polynomials`,
+        subtopic: `Cubic Polynomials · Relationship with Zeroes`,
+        statementHtml: `If $\\alpha, \\beta, \\gamma$ be the zeroes of the polynomial $P(x)$ such that $(\\alpha + \\beta + \\gamma) = 3$, $(\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha) = -10$ and $\\alpha\\beta\\gamma = -24$, then $P(x) = \\text{?}$`,
+        diagram: null,
+        options: [
+          { key: `A`, tex: `x^3 + 3x^2 - 10x + 24`, fallback: `x^3 + 3x^2 - 10x + 24` },
+          { key: `B`, tex: `x^3 + 3x^2 + 10x - 24`, fallback: `x^3 + 3x^2 + 10x - 24` },
+          { key: `C`, tex: `x^3 - 3x^2 - 10x + 24`, fallback: `x^3 - 3x^2 - 10x + 24` },
+          { key: `D`, tex: `\\text{None of these}`, fallback: `None of these` }
+        ],
+        correct: `C`,
+        hint: `Watch the alternating signs in the standard cubic identity: $P(x) = x^3 - (\\text{sum})x^2 + (\\text{pairwise product sum})x - (\\text{product})$.`,
+        steps: [
+          {
+            label: `Recall the general cubic polynomial with zeroes alpha, beta, and gamma`,
+            tex: `P(x) = k\\left[x^3 - (\\alpha + \\beta + \\gamma)x^2 + (\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha)x - \\alpha\\beta\\gamma\\right]`,
+            fallback: `P(x) = k[x^3 - (alpha+beta+gamma)x^2 + (alpha*beta + beta*gamma + gamma*alpha)x - alpha*beta*gamma]`,
+            note: `Take k = 1 because the candidate polynomials are monic (leading coefficient 1).`
+          },
+          {
+            label: `List the three given symmetric values`,
+            tex: `\\alpha + \\beta + \\gamma = 3, \\qquad \\alpha\\beta + \\beta\\gamma + \\gamma\\alpha = -10, \\qquad \\alpha\\beta\\gamma = -24`,
+            fallback: `sum = 3, pairwise sum = -10, product = -24`
+          },
+          {
+            label: `Substitute each value carefully with parentheses`,
+            tex: `P(x) = x^3 - (3)x^2 + (-10)x - (-24)`,
+            fallback: `P(x) = x^3 - (3)x^2 + (-10)x - (-24)`
+          },
+          {
+            label: `Simplify the signs on each term`,
+            tex: `P(x) = x^3 - 3x^2 - 10x + 24`,
+            fallback: `P(x) = x^3 - 3x^2 - 10x + 24`
+          }
+        ],
+        verification: `The polynomial $x^3 - 3x^2 - 10x + 24$ factorises as $(x - 2)(x + 3)(x - 4)$, giving zeroes $2, -3, 4$, whose sum is $3$, pairwise product sum is $-10$, and product is $-24$. Option C is correct.`
+      },
+      {
+        num: 50,
+        topic: `Geometry & Mensuration`,
+        subtopic: `Areas Related to Circles · Sectors in a Triangle`,
+        statementHtml: `Three horses are tethered with $7\\text{ metres}$ long ropes at the three corners of a triangular grass field having sides $28\\text{ metres}$, $45\\text{ metres}$ and $53\\text{ metres}$. How much area is there that the horses cannot graze in the field?`,
+        diagram: `q50`,
+        diagramCaption: `Right-angled field (28 m, 45 m, 53 m) with three 7 m corner sectors`,
+        options: [
+          { key: `A`, tex: `399\\text{ m}^2`, fallback: `399 m^2` },
+          { key: `B`, tex: `345\\text{ m}^2`, fallback: `345 m^2` },
+          { key: `C`, tex: `468\\text{ m}^2`, fallback: `468 m^2` },
+          { key: `D`, tex: `553\\text{ m}^2`, fallback: `553 m^2` }
+        ],
+        correct: `D`,
+        hint: `First check whether $28^2 + 45^2 = 53^2$ to compute the triangle's area effortlessly. Then combine the three circular sectors using the angle-sum property of a triangle ($\\theta_1 + \\theta_2 + \\theta_3 = 180^\\circ$).`,
+        steps: [
+          {
+            label: `Test if the field is a right-angled triangle using Pythagoras's theorem`,
+            tex: `28^2 + 45^2 = 784 + 2025 = 2809`,
+            fallback: `28^2 + 45^2 = 784 + 2025 = 2809`
+          },
+          {
+            label: `Compare with the square of the longest side`,
+            tex: `53^2 = 2809 \\implies 28^2 + 45^2 = 53^2`,
+            fallback: `53^2 = 2809 => 28^2 + 45^2 = 53^2`,
+            note: `By the converse of Pythagoras's theorem, the field is right-angled with perpendicular legs 28 m and 45 m.`
+          },
+          {
+            label: `Calculate the total area of the triangular field`,
+            tex: `\\text{Area}_{\\triangle} = \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 28 \\times 45`,
+            fallback: `Area = (1/2) * 28 * 45`
+          },
+          {
+            label: `Evaluate the triangle's area`,
+            tex: `\\text{Area}_{\\triangle} = 14 \\times 45 = 630\\text{ m}^2`,
+            fallback: `Area = 14 * 45 = 630 m^2`
+          },
+          {
+            label: `Write the combined area grazed by the three horses (radius r = 7 m)`,
+            tex: `\\text{Area}_{\\text{grazed}} = \\frac{\\theta_1}{360^\\circ}\\pi r^2 + \\frac{\\theta_2}{360^\\circ}\\pi r^2 + \\frac{\\theta_3}{360^\\circ}\\pi r^2`,
+            fallback: `Grazed area = (theta1/360)pi*r^2 + (theta2/360)pi*r^2 + (theta3/360)pi*r^2`,
+            note: `Since 7 m + 7 m = 14 m < 28 m, the three sectors do not overlap.`
+          },
+          {
+            label: `Factor out pi*r^2 / 360° and use the triangle angle-sum property`,
+            tex: `\\text{Area}_{\\text{grazed}} = \\frac{\\theta_1 + \\theta_2 + \\theta_3}{360^\\circ}\\pi r^2 = \\frac{180^\\circ}{360^\\circ}\\pi r^2 = \\frac{1}{2}\\pi r^2`,
+            fallback: `Grazed area = (180 / 360) * pi * r^2 = (1/2) * pi * r^2`
+          },
+          {
+            label: `Substitute pi = 22/7 and r = 7 m`,
+            tex: `\\text{Area}_{\\text{grazed}} = \\frac{1}{2} \\times \\frac{22}{7} \\times 7 \\times 7`,
+            fallback: `Grazed area = (1/2) * (22/7) * 7 * 7`
+          },
+          {
+            label: `Simplify the grazed area`,
+            tex: `\\text{Area}_{\\text{grazed}} = 11 \\times 7 = 77\\text{ m}^2`,
+            fallback: `Grazed area = 11 * 7 = 77 m^2`
+          },
+          {
+            label: `Subtract the grazed area from the total field area`,
+            tex: `\\text{Ungrazed Area} = 630 - 77 = 553\\text{ m}^2`,
+            fallback: `Ungrazed Area = 630 - 77 = 553 m^2`
+          }
+        ],
+        verification: `The three corner sectors combine into exactly one semicircle of radius $7\\text{ m}$ ($77\\text{ m}^2$). Subtracting from $630\\text{ m}^2$ leaves $553\\text{ m}^2$ (Option D).`
+      },
+      {
+        num: 51,
+        topic: `Algebra & Polynomials`,
+        subtopic: `Quadratic Equations · Time, Speed & Distance`,
+        statementHtml: `If a man walks $1\\text{ km/h}$ faster than his usual speed, then he covers a distance of $3\\text{ km}$ in $15\\text{ minutes}$ less time. What is his usual speed?`,
+        diagram: null,
+        options: [
+          { key: `A`, tex: `5\\text{ km/h}`, fallback: `5 km/h` },
+          { key: `B`, tex: `4\\text{ km/h}`, fallback: `4 km/h` },
+          { key: `C`, tex: `3\\text{ km/h}`, fallback: `3 km/h` },
+          { key: `D`, tex: `2\\text{ km/h}`, fallback: `2 km/h` }
+        ],
+        correct: `C`,
+        hint: `Convert $15\\text{ minutes}$ into hours ($\\frac{1}{4}\\text{ h}$) so units match $\\text{km/h}$, then equate $\\frac{3}{x} - \\frac{3}{x+1} = \\frac{1}{4}$.`,
+        steps: [
+          {
+            label: `Define the unknown usual speed`,
+            tex: `\\text{Let usual speed} = x\\text{ km/h} \\quad (x > 0), \\qquad \\text{faster speed} = (x + 1)\\text{ km/h}`,
+            fallback: `Let usual speed = x km/h (x > 0), faster speed = (x + 1) km/h`
+          },
+          {
+            label: `Write the time taken for 3 km at both speeds`,
+            tex: `t_{\\text{usual}} = \\frac{3}{x}\\text{ h}, \\qquad t_{\\text{faster}} = \\frac{3}{x + 1}\\text{ h}`,
+            fallback: `t_usual = 3/x h, t_faster = 3/(x + 1) h`
+          },
+          {
+            label: `Convert the 15-minute time saving into hours`,
+            tex: `15\\text{ minutes} = \\frac{15}{60}\\text{ hour} = \\frac{1}{4}\\text{ hour}`,
+            fallback: `15 minutes = 15/60 hour = 1/4 hour`
+          },
+          {
+            label: `Set up the time-difference equation`,
+            tex: `\\frac{3}{x} - \\frac{3}{x + 1} = \\frac{1}{4}`,
+            fallback: `3/x - 3/(x + 1) = 1/4`
+          },
+          {
+            label: `Take a common denominator on the left-hand side`,
+            tex: `\\frac{3(x + 1) - 3x}{x(x + 1)} = \\frac{1}{4}`,
+            fallback: `(3(x + 1) - 3x) / (x(x + 1)) = 1/4`
+          },
+          {
+            label: `Simplify the numerator`,
+            tex: `\\frac{3x + 3 - 3x}{x(x + 1)} = \\frac{3}{x(x + 1)} = \\frac{1}{4}`,
+            fallback: `3 / (x(x + 1)) = 1/4`
+          },
+          {
+            label: `Cross-multiply to clear fractions`,
+            tex: `x(x + 1) = 12`,
+            fallback: `x(x + 1) = 12`
+          },
+          {
+            label: `Expand and write in standard quadratic form`,
+            tex: `x^2 + x - 12 = 0`,
+            fallback: `x^2 + x - 12 = 0`
+          },
+          {
+            label: `Factorise the quadratic`,
+            tex: `(x + 4)(x - 3) = 0`,
+            fallback: `(x + 4)(x - 3) = 0`
+          },
+          {
+            label: `Solve for x and discard the negative root`,
+            tex: `x = -4 \\text{ (rejected)} \\quad \\text{or} \\quad x = 3\\text{ km/h}`,
+            fallback: `x = -4 (rejected) or x = 3 km/h`
+          }
+        ],
+        verification: `At $3\\text{ km/h}$, $3\\text{ km}$ takes $60\\text{ minutes}$; at $4\\text{ km/h}$, it takes $45\\text{ minutes}$—a saving of $15\\text{ minutes}$. Option C is correct.`
+      },
+      {
+        num: 52,
+        topic: `Number System & AP`,
+        subtopic: `Arithmetic Progressions · Sum of Terms`,
+        statementHtml: `Find the sum of all three-digit numbers which leave the remainder $3$ when divided by $7$.`,
+        diagram: null,
+        options: [
+          { key: `A`, tex: `70{,}720`, fallback: `70,720` },
+          { key: `B`, tex: `70{,}612`, fallback: `70,612` },
+          { key: `C`, tex: `71{,}612`, fallback: `71,612` },
+          { key: `D`, tex: `70{,}821`, fallback: `70,821` }
+        ],
+        correct: `D`,
+        hint: `Find the smallest three-digit number of the form $7k + 3$ (starting near $100$) and the largest (near $999$). They form an arithmetic progression with common difference $d = 7$.`,
+        steps: [
+          {
+            label: `Identify the range of three-digit numbers`,
+            tex: `100 \\le N \\le 999, \\qquad N = 7k + 3`,
+            fallback: `100 <= N <= 999, N = 7k + 3`
+          },
+          {
+            label: `Divide 100 by 7 to find the first three-digit term`,
+            tex: `100 = 7 \\times 14 + 2 \\implies a = 7 \\times 14 + 3 = 101`,
+            fallback: `100 = 7 * 14 + 2 => a = 7 * 14 + 3 = 101`,
+            note: `The previous term is 94 (two digits), so 101 is the smallest three-digit term.`
+          },
+          {
+            label: `Divide 999 by 7 to find the last three-digit term`,
+            tex: `999 = 7 \\times 142 + 5 \\implies l = 7 \\times 142 + 3 = 997`,
+            fallback: `999 = 7 * 142 + 5 => l = 7 * 142 + 3 = 997`,
+            note: `The next term is 1004 (four digits), so 997 is the largest three-digit term.`
+          },
+          {
+            label: `Write the Arithmetic Progression (AP) parameters`,
+            tex: `a = 101, \\qquad d = 7, \\qquad a_n = l = 997`,
+            fallback: `a = 101, d = 7, l = 997`
+          },
+          {
+            label: `Apply the n-th term formula to find the number of terms n`,
+            tex: `a_n = a + (n - 1)d \\implies 997 = 101 + (n - 1) \\times 7`,
+            fallback: `997 = 101 + (n - 1) * 7`
+          },
+          {
+            label: `Subtract 101 from both sides`,
+            tex: `896 = 7(n - 1)`,
+            fallback: `896 = 7(n - 1)`
+          },
+          {
+            label: `Divide by 7`,
+            tex: `n - 1 = \\frac{896}{7} = 128`,
+            fallback: `n - 1 = 896 / 7 = 128`
+          },
+          {
+            label: `Solve for n`,
+            tex: `n = 128 + 1 = 129`,
+            fallback: `n = 129`
+          },
+          {
+            label: `Apply the sum of an AP formula`,
+            tex: `S_n = \\frac{n}{2}(a + l) = \\frac{129}{2}(101 + 997)`,
+            fallback: `S_n = (129/2)(101 + 997)`
+          },
+          {
+            label: `Add inside the brackets and divide by 2`,
+            tex: `S_{129} = \\frac{129}{2} \\times 1098 = 129 \\times 549`,
+            fallback: `S_129 = (129/2) * 1098 = 129 * 549`
+          },
+          {
+            label: `Multiply out the final product`,
+            tex: `129 \\times 549 = (130 - 1) \\times 549 = 71{,}370 - 549 = 70{,}821`,
+            fallback: `129 * 549 = 71,370 - 549 = 70,821`
+          }
+        ],
+        verification: `Notice $k$ runs from $14$ to $142$ inclusive, which has $142 - 14 + 1 = 129$ integers, and $129 \\times 549$ ends in $9 \\times 9 = 81$ (units digit $1$), confirming Option D ($70,821$).`
+      },
+      {
+        num: 53,
+        topic: `Geometry & Mensuration`,
+        subtopic: `Surface Areas & Volumes · Solid Hemisphere`,
+        statementHtml: `The total surface area of a solid hemisphere is $4158\\text{ cm}^2$. What is its volume?`,
+        diagram: `q53`,
+        diagramCaption: `Solid hemisphere: curved face (2πr²) + flat circular base (πr²)`,
+        options: [
+          { key: `A`, tex: `38{,}808\\text{ cm}^3`, fallback: `38,808 cm^3` },
+          { key: `B`, tex: `35{,}648.91\\text{ cm}^3`, fallback: `35,648.91 cm^3` },
+          { key: `C`, tex: `19404\\text{ cm}^3`, fallback: `19404 cm^3` },
+          { key: `D`, tex: `28564\\text{ cm}^3`, fallback: `28564 cm^3` }
+        ],
+        correct: `C`,
+        hint: `Remember that a <em>solid</em> hemisphere has both a curved surface ($2\\pi r^2$) and a flat circular base ($\\pi r^2$), making its total surface area $3\\pi r^2$, not $2\\pi r^2$.`,
+        steps: [
+          {
+            label: `Write the formula for the total surface area of a solid hemisphere`,
+            tex: `\\text{TSA} = 2\\pi r^2 + \\pi r^2 = 3\\pi r^2`,
+            fallback: `TSA = 2*pi*r^2 + pi*r^2 = 3*pi*r^2`
+          },
+          {
+            label: `Equate to the given total surface area (using pi = 22/7)`,
+            tex: `3 \\times \\frac{22}{7} \\times r^2 = 4158`,
+            fallback: `3 * (22/7) * r^2 = 4158`
+          },
+          {
+            label: `Combine the numerical coefficient`,
+            tex: `\\frac{66}{7}r^2 = 4158`,
+            fallback: `(66/7) * r^2 = 4158`
+          },
+          {
+            label: `Isolate r²`,
+            tex: `r^2 = \\frac{4158 \\times 7}{66}`,
+            fallback: `r^2 = (4158 * 7) / 66`
+          },
+          {
+            label: `Divide 4158 by 66 (4158 ÷ 6 = 693; 693 ÷ 11 = 63)`,
+            tex: `r^2 = 63 \\times 7 = 441`,
+            fallback: `r^2 = 63 * 7 = 441`
+          },
+          {
+            label: `Take the positive square root to find the radius r`,
+            tex: `r = \\sqrt{441} = 21\\text{ cm}`,
+            fallback: `r = sqrt(441) = 21 cm`
+          },
+          {
+            label: `Write the volume formula for a hemisphere`,
+            tex: `V = \\frac{2}{3}\\pi r^3`,
+            fallback: `V = (2/3) * pi * r^3`
+          },
+          {
+            label: `Substitute pi = 22/7 and r = 21 cm`,
+            tex: `V = \\frac{2}{3} \\times \\frac{22}{7} \\times 21 \\times 21 \\times 21`,
+            fallback: `V = (2/3) * (22/7) * 21 * 21 * 21`
+          },
+          {
+            label: `Cancel 3 × 7 = 21 with one factor of 21`,
+            tex: `V = 2 \\times 22 \\times 21 \\times 21 = 44 \\times 441`,
+            fallback: `V = 2 * 22 * 21 * 21 = 44 * 441`
+          },
+          {
+            label: `Compute the final product`,
+            tex: `V = 40 \\times 441 + 4 \\times 441 = 17{,}640 + 1{,}764 = 19{,}404\\text{ cm}^3`,
+            fallback: `V = 17,640 + 1,764 = 19,404 cm^3`
+          }
+        ],
+        verification: `Watch out for Option A ($38,808\\text{ cm}^3$): that is $\\frac{4}{3}\\pi r^3$, the volume of a <em>full sphere</em> of radius $21\\text{ cm}$. Half of that is $19,404\\text{ cm}^3$ (Option C).`
+      },
+      {
+        num: 54,
+        topic: `Algebra & Polynomials`,
+        subtopic: `Cubic Polynomials · Product of Zeroes`,
+        statementHtml: `What is the product of the zeroes of $(4x^3 + 5x^2 - 6x)$ ?`,
+        diagram: null,
+        options: [
+          { key: `A`, tex: `-\\frac{5}{4}`, fallback: `-5/4` },
+          { key: `B`, tex: `\\frac{3}{2}`, fallback: `3/2` },
+          { key: `C`, tex: `\\text{zero}`, fallback: `zero` },
+          { key: `D`, tex: `-\\frac{3}{2}`, fallback: `-3/2` }
+        ],
+        correct: `C`,
+        hint: `Notice there is no constant term in $4x^3 + 5x^2 - 6x$. You can factor out $x$ immediately—what does that tell you about one of the zeroes?`,
+        steps: [
+          {
+            label: `Write the cubic polynomial in complete standard form ax³ + bx² + cx + d`,
+            tex: `P(x) = 4x^3 + 5x^2 - 6x + 0`,
+            fallback: `P(x) = 4x^3 + 5x^2 - 6x + 0`
+          },
+          {
+            label: `Identify the coefficients a and d`,
+            tex: `a = 4, \\qquad b = 5, \\qquad c = -6, \\qquad d = 0`,
+            fallback: `a = 4, b = 5, c = -6, d = 0`
+          },
+          {
+            label: `Apply Vieta's formula for the product of the zeroes of a cubic`,
+            tex: `\\alpha\\beta\\gamma = -\\frac{d}{a} = -\\frac{0}{4} = 0`,
+            fallback: `alpha * beta * gamma = -d / a = -0 / 4 = 0`
+          },
+          {
+            label: `Verify by factoring P(x) completely`,
+            tex: `P(x) = x(4x^2 + 5x - 6) = x(4x - 3)(x + 2)`,
+            fallback: `P(x) = x(4x^2 + 5x - 6) = x(4x - 3)(x + 2)`
+          },
+          {
+            label: `List the three zeroes and multiply them`,
+            tex: `0 \\times \\frac{3}{4} \\times (-2) = 0`,
+            fallback: `0 * (3/4) * (-2) = 0`
+          }
+        ],
+        verification: `Because $x = 0$ is itself a zero of $4x^3 + 5x^2 - 6x$, the product of all zeroes must be zero (Option C).`
+      },
+      {
+        num: 55,
+        topic: `Trigonometry`,
+        subtopic: `Trigonometric Identities · Solving for θ`,
+        statementHtml: `If $1 + \\cos^2\\theta = 3\\cos\\theta\\sin\\theta$, then choose the measure of $\\theta$.`,
+        diagram: null,
+        options: [
+          { key: `A`, tex: `30^\\circ`, fallback: `30°` },
+          { key: `B`, tex: `45^\\circ`, fallback: `45°` },
+          { key: `C`, tex: `60^\\circ`, fallback: `60°` },
+          { key: `D`, tex: `90^\\circ`, fallback: `90°` }
+        ],
+        correct: `B`,
+        hint: `Replace $1$ using the Pythagorean identity $1 = \\sin^2\\theta + \\cos^2\\theta$, then divide through by $\\cos^2\\theta$ to turn the equation into a quadratic in $\\tan\\theta$.`,
+        steps: [
+          {
+            label: `Start from the given trigonometric equation`,
+            tex: `1 + \\cos^2\\theta = 3\\cos\\theta\\sin\\theta`,
+            fallback: `1 + cos^2(theta) = 3*cos(theta)*sin(theta)`
+          },
+          {
+            label: `Replace 1 using the identity sin²θ + cos²θ = 1`,
+            tex: `(\\sin^2\\theta + \\cos^2\\theta) + \\cos^2\\theta = 3\\sin\\theta\\cos\\theta`,
+            fallback: `(sin^2(theta) + cos^2(theta)) + cos^2(theta) = 3*sin(theta)*cos(theta)`
+          },
+          {
+            label: `Combine like terms on the left-hand side`,
+            tex: `\\sin^2\\theta + 2\\cos^2\\theta = 3\\sin\\theta\\cos\\theta`,
+            fallback: `sin^2(theta) + 2*cos^2(theta) = 3*sin(theta)*cos(theta)`
+          },
+          {
+            label: `Bring all terms to one side`,
+            tex: `\\sin^2\\theta - 3\\sin\\theta\\cos\\theta + 2\\cos^2\\theta = 0`,
+            fallback: `sin^2(theta) - 3*sin(theta)*cos(theta) + 2*cos^2(theta) = 0`
+          },
+          {
+            label: `Check cos θ ≠ 0 (for θ = 90°, LHS = 1 while RHS = 0) and divide by cos²θ`,
+            tex: `\\frac{\\sin^2\\theta}{\\cos^2\\theta} - 3\\frac{\\sin\\theta}{\\cos\\theta} + 2 = 0`,
+            fallback: `sin^2(theta)/cos^2(theta) - 3*sin(theta)/cos(theta) + 2 = 0`
+          },
+          {
+            label: `Rewrite in terms of tan θ`,
+            tex: `\\tan^2\\theta - 3\\tan\\theta + 2 = 0`,
+            fallback: `tan^2(theta) - 3*tan(theta) + 2 = 0`
+          },
+          {
+            label: `Factorise the quadratic in tan θ`,
+            tex: `(\\tan\\theta - 1)(\\tan\\theta - 2) = 0`,
+            fallback: `(tan(theta) - 1)(tan(theta) - 2) = 0`
+          },
+          {
+            label: `Solve each factor`,
+            tex: `\\tan\\theta = 1 \\quad \\text{or} \\quad \\tan\\theta = 2`,
+            fallback: `tan(theta) = 1 or tan(theta) = 2`
+          },
+          {
+            label: `Identify the standard angle among the given choices`,
+            tex: `\\tan\\theta = 1 \\implies \\theta = 45^\\circ`,
+            fallback: `tan(theta) = 1 => theta = 45°`,
+            note: `tan θ = 2 gives θ ≈ 63.43°, which is not listed among the options.`
+          }
+        ],
+        verification: `Check $\\theta = 45^\\circ$: $\\text{LHS} = 1 + \\left(\\frac{1}{\\sqrt{2}}\\right)^2 = 1 + \\frac{1}{2} = \\frac{3}{2}$, and $\\text{RHS} = 3\\left(\\frac{1}{\\sqrt{2}}\\right)\\left(\\frac{1}{\\sqrt{2}}\\right) = \\frac{3}{2}$. Both sides match, confirming Option B ($45^\\circ$).`
+      }
+    ];
+
+    let appState = {
+      selected: {},
+      checked: {},
+      solutionOpen: {},
+      hintOpen: {},
+      viewMode: `all`,
+      activeQuestion: 46,
+      topicFilter: `all`,
+      needsSelectionPrompt: {}
+    };
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`)
+        .replace(/'/g, `&#39;`);
+    }
+
+    function renderTex(latex, displayMode, fallbackText) {
+      if (typeof window.katex !== `undefined` && typeof window.katex.renderToString === `function`) {
+        try {
+          return window.katex.renderToString(latex, {
+            displayMode: Boolean(displayMode),
+            throwOnError: false,
+            strict: false
+          });
+        } catch (err) {
+          return escapeHtml(fallbackText || latex);
+        }
+      }
+      return escapeHtml(fallbackText || latex);
+    }
+
+    function renderInlineMixed(text) {
+      if (!text) return ``;
+      const parts = String(text).split(/(\$[^$]+\$)/g);
+      return parts.map(function(part) {
+        if (part.length >= 2 && part.charAt(0) === `$` && part.charAt(part.length - 1) === `$`) {
+          const inner = part.slice(1, -1);
+          return renderTex(inner, false, inner);
+        }
+        return part;
+      }).join(``);
+    }
+
+    function buildDiagramSvg(kind) {
+      if (kind === `q46`) {
+        return `
+          <svg viewBox="0 0 280 215" width="100%" style="max-width: 270px; height: auto;" role="img" aria-label="Triangle ABC with segment DE parallel to base BC">
+            <polygon points="140,22 36,184 244,184" style="fill: var(--surface-container-low); stroke: var(--on-surface); stroke-width: 2; stroke-linejoin: round;" />
+            <line x1="78" y1="118" x2="202" y2="118" style="stroke: var(--secondary); stroke-width: 2.2;" />
+            <circle cx="140" cy="22" r="3.5" style="fill: var(--on-surface);" />
+            <circle cx="36" cy="184" r="3.5" style="fill: var(--on-surface);" />
+            <circle cx="244" cy="184" r="3.5" style="fill: var(--on-surface);" />
+            <circle cx="78" cy="118" r="3.5" style="fill: var(--secondary);" />
+            <circle cx="202" cy="118" r="3.5" style="fill: var(--secondary);" />
+            <path d="M135,113 L145,118 L135,123" style="fill: none; stroke: var(--secondary); stroke-width: 1.8;" />
+            <path d="M135,179 L145,184 L135,189" style="fill: none; stroke: var(--on-surface); stroke-width: 1.8;" />
+            <text x="140" y="14" text-anchor="middle" style="font-family: var(--font-label); font-size: 13px; font-weight: 600; fill: var(--on-surface);">A</text>
+            <text x="24" y="196" text-anchor="middle" style="font-family: var(--font-label); font-size: 13px; font-weight: 600; fill: var(--on-surface);">B</text>
+            <text x="256" y="196" text-anchor="middle" style="font-family: var(--font-label); font-size: 13px; font-weight: 600; fill: var(--on-surface);">C</text>
+            <text x="64" y="121" text-anchor="end" style="font-family: var(--font-label); font-size: 13px; font-weight: 600; fill: var(--secondary);">D</text>
+            <text x="216" y="121" text-anchor="start" style="font-family: var(--font-label); font-size: 13px; font-weight: 600; fill: var(--secondary);">E</text>
+            <text x="96" y="72" text-anchor="end" style="font-family: var(--font-label); font-size: 11px; fill: var(--on-surface-variant);">7x − 4</text>
+            <text x="48" y="156" text-anchor="end" style="font-family: var(--font-label); font-size: 11px; fill: var(--on-surface-variant);">3x + 4</text>
+            <text x="184" y="72" text-anchor="start" style="font-family: var(--font-label); font-size: 11px; fill: var(--on-surface-variant);">5x − 2</text>
+            <text x="232" y="156" text-anchor="start" style="font-family: var(--font-label); font-size: 11px; fill: var(--on-surface-variant);">3x</text>
+          </svg>
+        `;
+      }
+      if (kind === `q50`) {
+        return `
+          <svg viewBox="0 0 300 205" width="100%" style="max-width: 280px; height: auto;" role="img" aria-label="Right-angled triangular field with sides 28 m, 45 m, 53 m and three 7 m corner sectors">
+            <polygon points="44,32 44,174 268,174" style="fill: var(--positive-container); stroke: var(--on-surface); stroke-width: 2; stroke-linejoin: round;" />
+            <rect x="44" y="160" width="14" height="14" style="fill: none; stroke: var(--on-surface); stroke-width: 1.4;" />
+            <path d="M 44,32 L 44,68 A 36,36 0 0,0 74.4,51.2 Z" style="fill: var(--warning-container); stroke: var(--tertiary); stroke-width: 1.5;" />
+            <path d="M 44,174 L 80,174 A 36,36 0 0,0 44,138 Z" style="fill: var(--warning-container); stroke: var(--tertiary); stroke-width: 1.5;" />
+            <path d="M 268,174 L 237.6,154.8 A 36,36 0 0,0 232,174 Z" style="fill: var(--warning-container); stroke: var(--tertiary); stroke-width: 1.5;" />
+            <text x="34" y="106" text-anchor="end" style="font-family: var(--font-label); font-size: 11px; font-weight: 600; fill: var(--on-surface);">28 m</text>
+            <text x="156" y="192" text-anchor="middle" style="font-family: var(--font-label); font-size: 11px; font-weight: 600; fill: var(--on-surface);">45 m</text>
+            <text x="168" y="92" text-anchor="start" style="font-family: var(--font-label); font-size: 11px; font-weight: 600; fill: var(--on-surface);">53 m</text>
+            <text x="72" y="156" text-anchor="start" style="font-family: var(--font-label); font-size: 10px; fill: var(--tertiary);">r = 7 m</text>
+            <text x="142" y="144" text-anchor="middle" style="font-family: var(--font-label); font-size: 10px; fill: var(--positive);">Ungrazed</text>
+          </svg>
+        `;
+      }
+      if (kind === `q53`) {
+        return `
+          <svg viewBox="0 0 260 175" width="100%" style="max-width: 250px; height: auto;" role="img" aria-label="Solid hemisphere of radius r showing flat circular base and curved dome">
+            <path d="M 40,115 A 90,90 0 0,1 220,115 Z" style="fill: var(--secondary-container); stroke: var(--secondary); stroke-width: 2;" />
+            <ellipse cx="130" cy="115" rx="90" ry="24" style="fill: var(--surface-container-low); stroke: var(--on-surface); stroke-width: 2;" />
+            <line x1="130" y1="115" x2="220" y2="115" style="stroke: var(--tertiary); stroke-width: 2;" />
+            <circle cx="130" cy="115" r="3.5" style="fill: var(--on-surface);" />
+            <text x="175" y="108" text-anchor="middle" style="font-family: var(--font-label); font-size: 11px; font-weight: 600; fill: var(--tertiary);">r = 21 cm</text>
+            <text x="130" y="64" text-anchor="middle" style="font-family: var(--font-label); font-size: 11px; fill: var(--secondary);">Curved: 2πr²</text>
+            <text x="130" y="154" text-anchor="middle" style="font-family: var(--font-label); font-size: 11px; fill: var(--on-surface-variant);">Base: πr²</text>
+          </svg>
+        `;
+      }
+      return ``;
+    }
+
+    function getFilteredQuestions() {
+      return QUESTIONS.filter(function(q) {
+        const f = appState.topicFilter;
+        if (f === `all`) return true;
+        if (f === `unanswered`) return !appState.checked[q.num];
+        if (f === `incorrect`) return Boolean(appState.checked[q.num]) && appState.selected[q.num] !== q.correct;
+        return q.topic === f;
+      });
+    }
+
+    function computeStats() {
+      let attempted = 0;
+      let correct = 0;
+      let solutions = 0;
+      QUESTIONS.forEach(function(q) {
+        if (appState.checked[q.num]) {
+          attempted += 1;
+          if (appState.selected[q.num] === q.correct) {
+            correct += 1;
+          }
+        }
+        if (appState.solutionOpen[q.num]) {
+          solutions += 1;
+        }
+      });
+      return { attempted: attempted, correct: correct, solutions: solutions };
+    }
+
+    function renderSummary() {
+      const stats = computeStats();
+      const elAttempted = document.getElementById(`stat-attempted`);
+      const elRemaining = document.getElementById(`stat-remaining`);
+      const elCorrect = document.getElementById(`stat-correct`);
+      const elFill = document.getElementById(`progress-fill`);
+      const elAcc = document.getElementById(`stat-accuracy`);
+      const elAccNote = document.getElementById(`stat-accuracy-note`);
+      const elSol = document.getElementById(`stat-solutions`);
+
+      if (elAttempted) elAttempted.textContent = `${stats.attempted} / 10`;
+      if (elRemaining) {
+        const rem = 10 - stats.attempted;
+        elRemaining.textContent = rem === 0 ? `All questions checked` : `${rem} remaining to check`;
+      }
+      if (elCorrect) elCorrect.textContent = `${stats.correct} / 10`;
+      if (elFill) elFill.style.width = `${(stats.correct / 10) * 100}%`;
+      if (elAcc && elAccNote) {
+        if (stats.attempted === 0) {
+          elAcc.textContent = `—`;
+          elAccNote.textContent = `Check an answer to begin`;
+        } else {
+          const pct = Math.round((stats.correct / stats.attempted) * 100);
+          elAcc.textContent = `${pct}%`;
+          elAccNote.textContent = `${stats.correct} of ${stats.attempted} checked correct`;
+        }
+      }
+      if (elSol) elSol.textContent = `${stats.solutions} / 10`;
+
+      const toggleBtn = document.getElementById(`btn-toggle-all-solutions`);
+      if (toggleBtn) {
+        const allOpen = QUESTIONS.every(function(q) { return Boolean(appState.solutionOpen[q.num]); });
+        toggleBtn.textContent = allOpen ? `Hide All Solutions` : `Show All Solutions`;
+      }
+    }
+
+    function renderNavigator() {
+      const nav = document.getElementById(`question-nav`);
+      if (!nav) return;
+
+      const pillsHtml = QUESTIONS.map(function(q) {
+        const isChecked = Boolean(appState.checked[q.num]);
+        const isCorrect = isChecked && appState.selected[q.num] === q.correct;
+        const isWrong = isChecked && appState.selected[q.num] !== q.correct;
+        const isSelected = !isChecked && Boolean(appState.selected[q.num]);
+        const isCurrent = appState.viewMode === `focused` && appState.activeQuestion === q.num;
+
+        let cls = `q-pill`;
+        let mark = ``;
+        if (isCorrect) {
+          cls += ` is-correct`;
+          mark = `✓`;
+        } else if (isWrong) {
+          cls += ` is-wrong`;
+          mark = `×`;
+        } else if (isSelected) {
+          cls += ` is-selected`;
+        }
+        if (isCurrent) cls += ` is-current`;
+
+        const ariaLabel = `Question ${q.num}${isCorrect ? `, correct` : isWrong ? `, incorrect` : isSelected ? `, selected` : ``}`;
+        return `<button type="button" class="${cls}" onclick="jumpToQuestion(${q.num})" aria-label="${ariaLabel}">Q${q.num}${mark ? `<span>${mark}</span>` : ``}</button>`;
+      }).join(``);
+
+      nav.innerHTML = `<span class="nav-strip-label">Jump to:</span>${pillsHtml}`;
+    }
+
+    function renderFocusedPager(targetId, filteredList) {
+      const el = document.getElementById(targetId);
+      if (!el) return;
+      if (appState.viewMode !== `focused` || filteredList.length === 0) {
+        el.innerHTML = ``;
+        return;
+      }
+      const idx = filteredList.findIndex(function(q) { return q.num === appState.activeQuestion; });
+      const safeIdx = idx >= 0 ? idx : 0;
+      const currentQ = filteredList[safeIdx];
+      const hasPrev = safeIdx > 0;
+      const hasNext = safeIdx < filteredList.length - 1;
+
+      el.innerHTML = `
+        <div class="focused-pager">
+          <button type="button" class="btn btn-secondary" ${hasPrev ? `` : `disabled`} onclick="stepQuestion(-1)">← Previous Question</button>
+          <span class="focused-pager-meta">Viewing Question ${currentQ.num} (${safeIdx + 1} of ${filteredList.length} in current view)</span>
+          <button type="button" class="btn btn-primary" ${hasNext ? `` : `disabled`} onclick="stepQuestion(1)">Next Question →</button>
+        </div>
+      `;
+    }
+
+    function renderQuestionCard(q) {
+      const selectedKey = appState.selected[q.num] || null;
+      const isChecked = Boolean(appState.checked[q.num]);
+      const isCorrect = isChecked && selectedKey === q.correct;
+      const isWrong = isChecked && selectedKey !== q.correct;
+      const isSolutionOpen = Boolean(appState.solutionOpen[q.num]);
+      const isHintOpen = Boolean(appState.hintOpen[q.num]);
+      const showPrompt = Boolean(appState.needsSelectionPrompt[q.num]);
+
+      let statusText = `Unanswered`;
+      let statusCls = `status-badge`;
+      if (isCorrect) {
+        statusText = `Correct`;
+        statusCls += ` is-correct`;
+      } else if (isWrong) {
+        statusText = `Incorrect`;
+        statusCls += ` is-wrong`;
+      } else if (isSolutionOpen) {
+        statusText = `Solution Viewed`;
+        statusCls += ` is-revealed`;
+      }
+
+      const diagramHtml = q.diagram ? `
+        <figure class="diagram-box" style="margin: 0;">
+          ${buildDiagramSvg(q.diagram)}
+          <figcaption class="diagram-caption">${escapeHtml(q.diagramCaption)}</figcaption>
+        </figure>
+      ` : ``;
+
+      const optionsHtml = q.options.map(function(opt) {
+        const isSel = selectedKey === opt.key;
+        let optCls = `option-btn`;
+        if (isChecked) {
+          if (opt.key === q.correct) {
+            optCls += ` is-correct-choice`;
+          } else if (isSel && opt.key !== q.correct) {
+            optCls += ` is-wrong-choice`;
+          }
+        } else if (isSel) {
+          optCls += ` is-selected`;
+        }
+        return `
+          <button type="button" class="${optCls}" onclick="selectOption(${q.num}, '${opt.key}')" aria-pressed="${isSel ? `true` : `false`}">
+            <span class="option-letter">${opt.key}</span>
+            <span class="option-text">${renderTex(opt.tex, false, opt.fallback)}</span>
+          </button>
+        `;
+      }).join(``);
+
+      let feedbackHtml = ``;
+      if (isCorrect) {
+        feedbackHtml = `<div class="feedback-banner is-correct" role="status"><strong>Well done!</strong> Option ${q.correct} is correct. Review the step-by-step derivation below if you would like to double-check every line.</div>`;
+      } else if (isWrong) {
+        feedbackHtml = `<div class="feedback-banner is-wrong" role="status"><strong>Not quite.</strong> You selected Option ${selectedKey}, whereas the correct answer is <strong>Option ${q.correct}</strong>. Inspect each step below to see where the derivation leads.</div>`;
+      } else if (showPrompt) {
+        feedbackHtml = `<div class="feedback-banner is-prompt" role="status"><strong>Choose an option first:</strong> Select A, B, C, or D above before checking your answer, or click <em>Show Solution</em> to read the derivation.</div>`;
+      }
+
+      const hintHtml = isHintOpen ? `
+        <div class="hint-box">
+          <div class="hint-title">Method Hint</div>
+          <div>${renderInlineMixed(q.hint)}</div>
+        </div>
+      ` : ``;
+
+      const stepsHtml = isSolutionOpen ? `
+        <div class="solution-panel" id="solution-${q.num}">
+          <div class="solution-header">
+            <h3 class="solution-heading">Step-by-Step Solution</h3>
+            <span class="answer-chip">Correct Answer: Option ${q.correct}</span>
+          </div>
+          <ol class="solution-steps">
+            ${q.steps.map(function(step, idx) {
+              const stepNum = String(idx + 1).padStart(2, `0`);
+              return `
+                <li class="solution-step">
+                  <span class="step-index">${stepNum}</span>
+                  <div class="step-content">
+                    <span class="step-label">${escapeHtml(step.label)}</span>
+                    <div class="step-math-line">${renderTex(step.tex, true, step.fallback)}</div>
+                    ${step.note ? `<span class="step-note">${escapeHtml(step.note)}</span>` : ``}
+                  </div>
+                </li>
+              `;
+            }).join(``)}
+          </ol>
+          <div class="solution-verification">
+            <strong>Verification &amp; Check:</strong> ${renderInlineMixed(q.verification)}
+          </div>
+        </div>
+      ` : ``;
+
+      return `
+        <article class="figure-card question-card" id="question-${q.num}" aria-labelledby="q-title-${q.num}">
+          <div class="question-header">
+            <div class="question-id-group">
+              <span class="index-num" id="q-title-${q.num}">Q${q.num}</span>
+              <span class="topic-tag">${escapeHtml(q.subtopic)}</span>
+            </div>
+            <span class="${statusCls}">${statusText}</span>
+          </div>
+
+          <div class="question-body-grid${q.diagram ? ` has-diagram` : ``}">
+            <p class="problem-statement">${renderInlineMixed(q.statementHtml)}</p>
+            ${diagramHtml}
+          </div>
+
+          <fieldset class="options-fieldset">
+            <legend class="options-legend">Select one option</legend>
+            <div class="options-grid">
+              ${optionsHtml}
+            </div>
+          </fieldset>
+
+          <div class="question-actions">
+            <div class="question-actions-left">
+              <button type="button" class="btn btn-primary" onclick="checkAnswer(${q.num})">${isChecked ? `Re-check Answer` : `Check Answer`}</button>
+              <button type="button" class="btn btn-secondary" onclick="toggleSolution(${q.num})">${isSolutionOpen ? `Hide Solution` : `Show Solution`}</button>
+              <button type="button" class="btn btn-ghost" onclick="toggleHint(${q.num})">${isHintOpen ? `Hide Hint` : `Hint`}</button>
+            </div>
+            ${(selectedKey || isChecked) ? `<button type="button" class="btn btn-ghost" onclick="clearQuestion(${q.num})">Clear Choice</button>` : ``}
+          </div>
+
+          ${feedbackHtml}
+          ${hintHtml}
+          ${stepsHtml}
+        </article>
+      `;
+    }
+
+    function renderAll() {
+      const container = document.getElementById(`questions-container`);
+      if (!container) return;
+
+      const filtered = getFilteredQuestions();
+
+      if (appState.viewMode === `focused` && filtered.length > 0) {
+        const existsInFiltered = filtered.some(function(q) { return q.num === appState.activeQuestion; });
+        if (!existsInFiltered) {
+          appState.activeQuestion = filtered[0].num;
+        }
+      }
+
+      renderSummary();
+      renderNavigator();
+      renderFocusedPager(`focused-pager-top`, filtered);
+      renderFocusedPager(`focused-pager-bottom`, filtered);
+
+      const modeAllBtn = document.getElementById(`btn-mode-all`);
+      const modeFocusedBtn = document.getElementById(`btn-mode-focused`);
+      if (modeAllBtn) modeAllBtn.classList.toggle(`is-active`, appState.viewMode === `all`);
+      if (modeFocusedBtn) modeFocusedBtn.classList.toggle(`is-active`, appState.viewMode === `focused`);
+
+      const filterSelect = document.getElementById(`topic-filter`);
+      if (filterSelect) filterSelect.value = appState.topicFilter;
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <div>
+              <strong>No questions match this filter yet.</strong>
+              <p style="margin: var(--space-xs) 0 0 0; color: var(--on-surface-variant);">For example, “Needs Review” only lists questions after you check an incorrect answer.</p>
+            </div>
+            <button type="button" class="btn btn-primary" onclick="setFilter('all')">Show All 10 Questions</button>
+          </div>
+        `;
+        return;
+      }
+
+      const toShow = appState.viewMode === `focused`
+        ? filtered.filter(function(q) { return q.num === appState.activeQuestion; })
+        : filtered;
+
+      container.innerHTML = toShow.map(renderQuestionCard).join(``);
+    }
+
+    async function persistState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState({
+            selected: appState.selected,
+            checked: appState.checked,
+            solutionOpen: appState.solutionOpen,
+            hintOpen: appState.hintOpen,
+            viewMode: appState.viewMode,
+            activeQuestion: appState.activeQuestion,
+            topicFilter: appState.topicFilter
+          });
+        } catch (err) {
+          /* Ignore persistence errors in standalone preview */
+        }
+      }
+    }
+
+    function selectOption(qNum, optKey) {
+      appState.selected[qNum] = optKey;
+      appState.needsSelectionPrompt[qNum] = false;
+      if (appState.checked[qNum]) {
+        delete appState.checked[qNum];
+      }
+      renderAll();
+      persistState();
+    }
+
+    function checkAnswer(qNum) {
+      if (!appState.selected[qNum]) {
+        appState.needsSelectionPrompt[qNum] = true;
+        renderAll();
+        return;
+      }
+      appState.needsSelectionPrompt[qNum] = false;
+      appState.checked[qNum] = true;
+      appState.solutionOpen[qNum] = true;
+      renderAll();
+      persistState();
+    }
+
+    function toggleSolution(qNum) {
+      appState.solutionOpen[qNum] = !appState.solutionOpen[qNum];
+      renderAll();
+      persistState();
+    }
+
+    function toggleHint(qNum) {
+      appState.hintOpen[qNum] = !appState.hintOpen[qNum];
+      renderAll();
+      persistState();
+    }
+
+    function clearQuestion(qNum) {
+      delete appState.selected[qNum];
+      delete appState.checked[qNum];
+      appState.needsSelectionPrompt[qNum] = false;
+      renderAll();
+      persistState();
+    }
+
+    function toggleAllSolutions() {
+      const allOpen = QUESTIONS.every(function(q) { return Boolean(appState.solutionOpen[q.num]); });
+      QUESTIONS.forEach(function(q) {
+        appState.solutionOpen[q.num] = !allOpen;
+      });
+      renderAll();
+      persistState();
+    }
+
+    function setFilter(val) {
+      appState.topicFilter = val;
+      renderAll();
+      persistState();
+    }
+
+    function setViewMode(mode) {
+      appState.viewMode = mode;
+      renderAll();
+      persistState();
+    }
+
+    function jumpToQuestion(qNum) {
+      if (appState.topicFilter !== `all`) {
+        const filtered = getFilteredQuestions();
+        const inFilter = filtered.some(function(q) { return q.num === qNum; });
+        if (!inFilter) {
+          appState.topicFilter = `all`;
+        }
+      }
+      appState.activeQuestion = qNum;
+      renderAll();
+      persistState();
+      const target = document.getElementById(`question-${qNum}`);
+      if (target) {
+        target.scrollIntoView({ behavior: `smooth`, block: `start` });
+      }
+    }
+
+    function stepQuestion(delta) {
+      const filtered = getFilteredQuestions();
+      if (filtered.length === 0) return;
+      const idx = filtered.findIndex(function(q) { return q.num === appState.activeQuestion; });
+      const nextIdx = Math.max(0, Math.min(filtered.length - 1, (idx >= 0 ? idx : 0) + delta));
+      appState.activeQuestion = filtered[nextIdx].num;
+      renderAll();
+      persistState();
+    }
+
+    function resetProgress(btn) {
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.classList.add(`is-armed`);
+        btn.textContent = `Click again to reset`;
+        setTimeout(function() {
+          if (btn && btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.classList.remove(`is-armed`);
+            btn.textContent = `Reset Progress`;
+          }
+        }, 4000);
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.classList.remove(`is-armed`);
+        btn.textContent = `Reset Progress`;
+      }
+      appState.selected = {};
+      appState.checked = {};
+      appState.solutionOpen = {};
+      appState.hintOpen = {};
+      appState.needsSelectionPrompt = {};
+      appState.topicFilter = `all`;
+      appState.activeQuestion = 46;
+      renderAll();
+      persistState();
+    }
+
+    function exportSummary() {
+      const stats = computeStats();
+      const lines = [
+        `Class 10 NSTSE Mathematics Practice Summary (Questions 46-55)`,
+        `Attempted: ${stats.attempted}/10 | Correct: ${stats.correct}/10`,
+        ``
+      ];
+      QUESTIONS.forEach(function(q) {
+        const sel = appState.selected[q.num] || `-`;
+        const status = appState.checked[q.num]
+          ? (sel === q.correct ? `Correct` : `Incorrect`)
+          : `Unchecked`;
+        lines.push(`Q${q.num} (${q.subtopic}): Selected ${sel} | Key ${q.correct} | Status: ${status}`);
+      });
+      const content = lines.join(`\n`);
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `nstse-class10-maths-q46-q55-summary.txt`
+        });
+      }
+    }
+
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState.selected = saved.selected || {};
+            appState.checked = saved.checked || {};
+            appState.solutionOpen = saved.solutionOpen || {};
+            appState.hintOpen = saved.hintOpen || {};
+            appState.viewMode = saved.viewMode === `focused` ? `focused` : `all`;
+            appState.activeQuestion = typeof saved.activeQuestion === `number` ? saved.activeQuestion : 46;
+            appState.topicFilter = saved.topicFilter || `all`;
+          }
+        } catch (err) {
+          /* Fall back to fresh initial state */
+        }
+      }
+      renderAll();
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
